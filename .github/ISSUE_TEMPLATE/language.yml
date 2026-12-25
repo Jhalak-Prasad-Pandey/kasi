@@ -1,0 +1,24 @@
+name: Results for another language or model
+description: You ran the reading test and want to share what you found
+labels: [results]
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Model and quantisation
+      placeholder: qwen3.5:4b, Q4_K_M
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: Language
+    validations:
+      required: true
+  - type: textarea
+    id: numbers
+    attributes:
+      label: Your numbers
+      description: The table that experiments/reading_test.py prints, or your file with probabilities
+    validations:
+      required: true

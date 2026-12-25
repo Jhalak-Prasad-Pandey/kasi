@@ -1,0 +1,22 @@
+name: Something is wrong
+description: A wrong result, a crash, or a file that is not read correctly
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: How can I repeat it?
+      description: A few lines of code or a small file are best. Please remove private data first.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The output of "kasi --version", or "web page" with the name of your browser

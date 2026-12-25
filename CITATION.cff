@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: If you use Kasi in your work, please cite it like this.
+title: "Kasi: which AI answers can skip the human check?"
+type: software
+authors:
+  - family-names: Pandey
+    given-names: Jhalak Prasad
+version: 0.1.0
+date-released: 2026-12-25
+license: MIT
+url: https://jhalak-prasad-pandey.github.io/kasi/
+repository-code: https://github.com/Jhalak-Prasad-Pandey/kasi
+abstract: >-
+  Kasi finds the score above which AI answers can be accepted without a person checking them, with a
+  finite-sample guarantee on the error rate, and raises an alarm when the answers become worse. The
+  repository also measures how often small language models are wrong when they agree with
+  themselves, in English and in Nepali.
