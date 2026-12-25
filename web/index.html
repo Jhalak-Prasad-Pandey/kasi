@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kasi: which AI answers can skip the human check?</title>
+    <meta
+      name="description"
+      content="Give Kasi answers that people have already checked. It finds the score above which new AI answers can be accepted without a person, with a statistical guarantee."
+    />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <link rel="canonical" href="https://jhalak-prasad-pandey.github.io/kasi/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://jhalak-prasad-pandey.github.io/kasi/" />
+    <meta property="og:title" content="Which AI answers can skip the human check?" />
+    <meta
+      property="og:description"
+      content="A small AI gives the same answer 10 times out of 10. It can still be wrong: 2% to 11% of the time in English, 11% to 54% in Nepali. Test which answers of your AI you can accept."
+    />
+    <meta property="og:image" content="https://jhalak-prasad-pandey.github.io/kasi/card.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand" href="https://github.com/Jhalak-Prasad-Pandey/kasi">
+        <img src="icon.svg" alt="" width="30" height="30" />
+        <span>Kasi <span lang="ne">कसी</span></span>
+      </a>
+      <a href="https://github.com/Jhalak-Prasad-Pandey/kasi">Code and findings on GitHub</a>
+    </header>
+
+    <main>
+      <div class="opening">
+        <h1>Which AI answers can skip the human check?</h1>
+        <p>
+          A goldsmith rubs gold on a dark stone, a <em>kasi</em>, to see if it is real. This page
+          does the same with AI answers. Give it answers that people have already checked. It finds
+          the score above which new ones can be accepted without a person.
+        </p>
+      </div>
+
+      <p id="stamp" class="print-only"></p>
+
+      <section class="test" aria-label="The test">
+        <div class="samples" role="group" aria-label="Answers to test">
+          <button type="button" data-example="bank_messages.csv">Bank messages</button>
+          <button type="button" data-example="reading_english.csv">Reading test in English</button>
+          <button type="button" data-example="reading_nepali.csv">Same test in Nepali</button>
+          <button type="button" data-example="reading_nepali_new_ai.csv">Nepali, newer AI</button>
+          <label class="file">
+            Your own file
+            <input id="file" type="file" accept=".csv,.tsv,.txt,text/csv" />
+          </label>
+        </div>
+        <p id="about" class="about"></p>
+
+        <figure class="stone">
+          <div class="slab">
+            <canvas id="stone" role="img"></canvas>
+            <span id="cut-accepted" class="chalk accepted">accepted</span>
+            <span id="cut-person" class="chalk person">goes to a person</span>
+            <output id="streak" class="streak" hidden></output>
+          </div>
+          <figcaption>
+            Each streak is one checked answer, the surest on the left.
+            <span class="key right">Gold, above the line: right.</span>
+            <span class="key wrong">Red, below: wrong.</span>
+          </figcaption>
+        </figure>
+
+        <div class="columns">
+          <form id="wish" class="wish">
+            <p>
+              At most
+              <label
+                ><span class="sr-only">Largest share of wrong answers, in percent</span
+                ><input id="limit" type="number" min="0.1" max="50" step="0.1" value="3" /></label
+              >% of the accepted answers may be wrong. I want to be
+              <label
+                ><span class="sr-only">Confidence</span
+                ><select id="confidence">
+                  <option value="0.9">90%</option>
+                  <option value="0.95">95%</option>
+                  <option value="0.99">99%</option>
+                </select></label
+              >
+              sure of that.
+            </p>
+          </form>
+          <div id="verdict" class="verdict" aria-live="polite"></div>
+        </div>
+
+        <div id="later" class="later" hidden>
+          <figure class="stone">
+            <div class="slab small"><canvas id="later-stone" role="img"></canvas></div>
+          </figure>
+          <p id="later-result" class="result" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <section class="columns ruled">
+        <h2>What would it save?</h2>
+        <div>
+          <p class="blanks">
+            With
+            <label
+              ><span class="sr-only">Cases a month</span
+              ><input id="volume" type="number" min="0" value="10000"
+            /></label>
+            cases a month,
+            <label
+              ><span class="sr-only">Spot checks a month</span
+              ><input id="audits" type="number" min="0" value="200"
+            /></label>
+            spot checks, and a cost of
+            <label
+              ><span class="sr-only">Cost of one human check</span
+              ><input id="cost" type="number" min="0" step="0.01" value="20"
+            /></label>
+            for one human check:
+          </p>
+          <p id="saving" class="result" aria-live="polite"></p>
+          <p id="saving-note" class="quiet"></p>
+        </div>
+      </section>
+
+      <section class="columns ruled">
+        <h2>Keep watching it</h2>
+        <div>
+          <p>
+            Every week, let a person check a few accepted answers, picked at random. Record each
+            one, oldest first. If the answers become worse than your limit, an alarm goes off.
+          </p>
+          <div class="slab small"><canvas id="watch-stone" role="img"></canvas></div>
+          <div class="buttons no-print">
+            <button type="button" id="was-right">It was right</button>
+            <button type="button" id="was-wrong">It was wrong</button>
+            <button type="button" id="undo" class="plain">Undo</button>
+            <button type="button" id="restart" class="plain">Start again</button>
+          </div>
+          <p id="watch-result" class="result" aria-live="polite"></p>
+          <p class="quiet">
+            Big problems show quickly, small ones slowly. With a limit of 3%, the alarm typically
+            comes after about 90 checks if 9% are wrong from the start, and after about 250 if 6%
+            are. After a long good time it needs about three times as many. At most 5% of all
+            watches ever give a false alarm. This browser remembers your entries.
+          </p>
+        </div>
+      </section>
+
+      <section class="columns ruled">
+        <h2>What this promises, and what it does not</h2>
+        <ul>
+          <li>
+            It holds for new answers of the same kind. A new product, language or AI version needs a
+            new check.
+          </li>
+          <li>Pick the answers to check at random, not the easy ones or the hard ones.</li>
+          <li>
+            90% sure means that up to 1 in 10 such checks may end in a wrong promise. Choose 99%
+            when mistakes are expensive.
+          </li>
+          <li>
+            Wrong means different from what your checkers said. If they make mistakes, those are
+            included.
+          </li>
+          <li>
+            Decide your limit before you look. Trying many limits, or adding answers to a file until
+            it passes, breaks the promise.
+          </li>
+        </ul>
+      </section>
+
+      <section id="file-help" class="columns ruled no-print">
+        <h2>What your file should look like</h2>
+        <div>
+          <p>
+            A CSV file with one row per answer. <code>score</code> says how sure the AI was; higher
+            means surer. <code>correct</code> is <code>yes</code> or <code>no</code>, judged by a
+            person. Leave it empty if nobody checked.
+          </p>
+          <pre>
+score,correct
+0.97,yes
+0.41,no
+0.88,</pre>
+          <p>
+            Instead of <code>correct</code> you can give two columns: <code>answer</code> and
+            <code>gold</code>, the right answer. Your file stays on this computer. The page sends
+            nothing anywhere and also works without internet.
+          </p>
+          <button type="button" id="print" class="plain">Print the result or save it as PDF</button>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p lang="ne" class="proverb">अकबरी सुनलाई कसी लगाउनु पर्दैन।</p>
+      <p>
+        Pure gold needs no touchstone, says a Nepali proverb. AI answers do. Kasi is open source
+        under the
+        <a href="https://github.com/Jhalak-Prasad-Pandey/kasi/blob/main/LICENSE">MIT licence</a>.
+      </p>
+      <p>
+        The examples are made from
+        <a href="https://huggingface.co/datasets/PolyAI/banking77">Banking77</a> (Casanueva et al.,
+        <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>) and
+        <a href="https://huggingface.co/datasets/facebook/belebele">Belebele</a> (Bandarkar et al.,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>).
+      </p>
+    </footer>
+
+    <script src="kasi.js"></script>
+    <script src="examples.js"></script>
+    <script src="stone.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

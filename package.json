@@ -1,0 +1,18 @@
+{
+  "name": "kasi-web",
+  "private": true,
+  "description": "Tools for testing the web page. The page itself has no dependencies.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/page.test.js",
+    "format": "prettier --write web tests/*.js tools/*.js package.json",
+    "check-format": "prettier --check web tests/*.js tools/*.js package.json"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.1",
+    "prettier": "3.10.3"
+  },
+  "prettier": {
+    "printWidth": 100
+  }
+}
