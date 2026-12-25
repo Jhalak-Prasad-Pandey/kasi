@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 638" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', Helvetica, Arial, sans-serif" role="img" aria-label="The AI gives the same answer 10 times out of 10. How often is it wrong?">
+<text x="0" y="26" font-size="25" fill="#f0f6fc" font-weight="600">The AI gives the same answer 10 times out of 10. How often is it wrong?</text>
+<text x="0" y="56" font-size="19" fill="#9198a1">Three small AIs, the same 900 reading questions in each language.</text>
+<circle cx="8" cy="85" r="8" fill="#6e7681"/>
+<text x="24" y="92" font-size="19" fill="#f0f6fc">what the AI expects, by its own probabilities</text>
+<rect x="438" y="80" width="42" height="10" rx="5" fill="#f0654f" fill-opacity=".35"/>
+<circle cx="459" cy="85" r="8" fill="#f0654f"/>
+<text x="490" y="92" font-size="19" fill="#f0f6fc">the truth, with its 95% range</text>
+<path stroke="#3d444d" d="M250.0 144V606"/>
+<text x="250" y="628" font-size="17" fill="#9198a1" text-anchor="middle">0%</text>
+<path stroke="#3d444d" d="M329.2 144V606"/>
+<text x="329.231" y="628" font-size="17" fill="#9198a1" text-anchor="middle">10%</text>
+<path stroke="#3d444d" d="M408.5 144V606"/>
+<text x="408.462" y="628" font-size="17" fill="#9198a1" text-anchor="middle">20%</text>
+<path stroke="#3d444d" d="M487.7 144V606"/>
+<text x="487.692" y="628" font-size="17" fill="#9198a1" text-anchor="middle">30%</text>
+<path stroke="#3d444d" d="M566.9 144V606"/>
+<text x="566.923" y="628" font-size="17" fill="#9198a1" text-anchor="middle">40%</text>
+<path stroke="#3d444d" d="M646.2 144V606"/>
+<text x="646.154" y="628" font-size="17" fill="#9198a1" text-anchor="middle">50%</text>
+<path stroke="#3d444d" d="M725.4 144V606"/>
+<text x="725.385" y="628" font-size="17" fill="#9198a1" text-anchor="middle">60%</text>
+<text x="882" y="138" font-size="18" fill="#9198a1" text-anchor="end">expects</text>
+<text x="1000" y="138" font-size="18" fill="#9198a1" text-anchor="end">is wrong</text>
+<text x="0" y="138" font-size="20" fill="#f0f6fc" font-weight="600">Qwen 3.5 4B, from 2026</text>
+<text x="18" y="180" font-size="20" fill="#f0f6fc">English</text>
+<path stroke="#6e7681" stroke-width="2.5" d="M272.3 173H265.5"/>
+<rect x="259.9" y="168" width="12.0" height="10" rx="5" fill="#f0654f" fill-opacity=".35"/>
+<circle cx="272.3" cy="173" r="8" fill="#6e7681" stroke="#0d1117" stroke-width="2"/>
+<circle cx="265.5" cy="173" r="8" fill="#f0654f" stroke="#0d1117" stroke-width="2"/>
+<text x="882" y="180" font-size="20" fill="#9198a1" text-anchor="end">2.8%</text>
+<text x="1000" y="180" font-size="20" fill="#f0f6fc" text-anchor="end" font-weight="600">2.0%</text>
+<text x="18" y="216" font-size="20" fill="#f0f6fc">Nepali</text>
+<path stroke="#6e7681" stroke-width="2.5" d="M293.8 209H335.2"/>
+<rect x="316.5" y="204" width="38.2" height="10" rx="5" fill="#f0654f" fill-opacity=".35"/>
+<circle cx="293.8" cy="209" r="8" fill="#6e7681" stroke="#0d1117" stroke-width="2"/>
+<circle cx="335.2" cy="209" r="8" fill="#f0654f" stroke="#0d1117" stroke-width="2"/>
+<text x="882" y="216" font-size="20" fill="#9198a1" text-anchor="end">5.5%</text>
+<text x="1000" y="216" font-size="20" fill="#f0f6fc" text-anchor="end" font-weight="600">10.8%</text>
+<text x="18" y="252" font-size="20" fill="#f0f6fc">Nepali in Latin letters</text>
+<path stroke="#6e7681" stroke-width="2.5" d="M341.9 245H519.4"/>
+<rect x="469.0" y="240" width="110.6" height="10" rx="5" fill="#f0654f" fill-opacity=".35"/>
+<circle cx="341.9" cy="245" r="8" fill="#6e7681" stroke="#0d1117" stroke-width="2"/>
+<circle cx="519.4" cy="245" r="8" fill="#f0654f" stroke="#0d1117" stroke-width="2"/>
+<text x="882" y="252" font-size="20" fill="#9198a1" text-anchor="end">11.6%</text>
+<text x="1000" y="252" font-size="20" fill="#f0f6fc" text-anchor="end" font-weight="600">34.0%</text>
+<text x="0" y="308" font-size="20" fill="#f0f6fc" font-weight="600">Qwen 2.5 7B, from 2024</text>
+<text x="18" y="350" font-size="20" fill="#f0f6fc">English</text>
+<path stroke="#6e7681" stroke-width="2.5" d="M251.0 343H294.1"/>
+<rect x="282.7" y="338" width="24.0" height="10" rx="5" fill="#f0654f" fill-opacity=".35"/>
+<circle cx="251.0" cy="343" r="8" fill="#6e7681" stroke="#0d1117" stroke-width="2"/>
+<circle cx="294.1" cy="343" r="8" fill="#f0654f" stroke="#0d1117" stroke-width="2"/>
+<text x="882" y="350" font-size="20" fill="#9198a1" text-anchor="end">0.1%</text>
+<text x="1000" y="350" font-size="20" fill="#f0f6fc" text-anchor="end" font-weight="600">5.6%</text>
+<text x="18" y="386" font-size="20" fill="#f0f6fc">Nepali</text>
+<path stroke="#6e7681" stroke-width="2.5" d="M256.6 379H599.7"/>
+<rect x="571.3" y="374" width="56.5" height="10" rx="5" fill="#f0654f" fill-opacity=".35"/>
+<circle cx="256.6" cy="379" r="8" fill="#6e7681" stroke="#0d1117" stroke-width="2"/>
+<circle cx="599.7" cy="379" r="8" fill="#f0654f" stroke="#0d1117" stroke-width="2"/>
+<text x="882" y="386" font-size="20" fill="#9198a1" text-anchor="end">0.8%</text>
+<text x="1000" y="386" font-size="20" fill="#f0f6fc" text-anchor="end" font-weight="600">44.1%</text>
+<text x="18" y="422" font-size="20" fill="#f0f6fc">Nepali in Latin letters</text>
+<path stroke="#6e7681" stroke-width="2.5" d="M260.8 415H724.8"/>
+<rect x="696.0" y="410" width="59.5" height="10" rx="5" fill="#f0654f" fill-opacity=".35"/>
+<circle cx="260.8" cy="415" r="8" fill="#6e7681" stroke="#0d1117" stroke-width="2"/>
+<circle cx="724.8" cy="415" r="8" fill="#f0654f" stroke="#0d1117" stroke-width="2"/>
+<text x="882" y="422" font-size="20" fill="#9198a1" text-anchor="end">1.4%</text>
+<text x="1000" y="422" font-size="20" fill="#f0f6fc" text-anchor="end" font-weight="600">59.9%</text>
+<text x="0" y="478" font-size="20" fill="#f0f6fc" font-weight="600">Qwen 2.5 3B, from 2024</text>
+<text x="18" y="520" font-size="20" fill="#f0f6fc">English</text>
+<path stroke="#6e7681" stroke-width="2.5" d="M251.4 513H334.2"/>
+<rect x="318.8" y="508" width="31.2" height="10" rx="5" fill="#f0654f" fill-opacity=".35"/>
+<circle cx="251.4" cy="513" r="8" fill="#6e7681" stroke="#0d1117" stroke-width="2"/>
+<circle cx="334.2" cy="513" r="8" fill="#f0654f" stroke="#0d1117" stroke-width="2"/>
+<text x="882" y="520" font-size="20" fill="#9198a1" text-anchor="end">0.2%</text>
+<text x="1000" y="520" font-size="20" fill="#f0f6fc" text-anchor="end" font-weight="600">10.6%</text>
+<text x="18" y="556" font-size="20" fill="#f0f6fc">Nepali</text>
+<path stroke="#6e7681" stroke-width="2.5" d="M259.6 549H679.1"/>
+<rect x="651.5" y="544" width="57.4" height="10" rx="5" fill="#f0654f" fill-opacity=".35"/>
+<circle cx="259.6" cy="549" r="8" fill="#6e7681" stroke="#0d1117" stroke-width="2"/>
+<circle cx="679.1" cy="549" r="8" fill="#f0654f" stroke="#0d1117" stroke-width="2"/>
+<text x="882" y="556" font-size="20" fill="#9198a1" text-anchor="end">1.2%</text>
+<text x="1000" y="556" font-size="20" fill="#f0f6fc" text-anchor="end" font-weight="600">54.2%</text>
+<text x="18" y="592" font-size="20" fill="#f0f6fc">Nepali in Latin letters</text>
+<path stroke="#6e7681" stroke-width="2.5" d="M260.4 585H725.8"/>
+<rect x="696.1" y="580" width="59.3" height="10" rx="5" fill="#f0654f" fill-opacity=".35"/>
+<circle cx="260.4" cy="585" r="8" fill="#6e7681" stroke="#0d1117" stroke-width="2"/>
+<circle cx="725.8" cy="585" r="8" fill="#f0654f" stroke="#0d1117" stroke-width="2"/>
+<text x="882" y="592" font-size="20" fill="#9198a1" text-anchor="end">1.3%</text>
+<text x="1000" y="592" font-size="20" fill="#f0f6fc" text-anchor="end" font-weight="600">60.1%</text>
+</svg>

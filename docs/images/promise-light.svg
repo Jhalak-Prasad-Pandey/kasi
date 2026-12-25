@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 350" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', Helvetica, Arial, sans-serif" role="img" aria-label="929 certificates, 8 of them wrong">
+<text x="0" y="26" font-size="25" fill="#1f2328" font-weight="600">929 certificates, 8 of them wrong</text>
+<text x="0" y="56" font-size="19" fill="#59636e">1,000 checks with 500 bank messages each. A certificate promises an error rate below 3%.</text>
+<text x="0" y="81" font-size="19" fill="#59636e">At 90% confidence, up to 100 of the 1,000 checks may give a wrong one.</text>
+<path fill="#257de0" d="M81.0 296v-3.1q0 -4 4 -4h20.0q4 0 4 4v3.1Z"/>
+<path fill="#257de0" d="M111.0 296v-30.3q0 -4 4 -4h20.0q4 0 4 4v30.3Z"/>
+<path fill="#257de0" d="M141.0 296v-57.4q0 -4 4 -4h20.0q4 0 4 4v57.4Z"/>
+<path fill="#257de0" d="M171.0 296v-67.4q0 -4 4 -4h20.0q4 0 4 4v67.4Z"/>
+<path fill="#257de0" d="M201.0 296v-0.0q0 -3 3 -3h22.0q3 0 3 3v0.0Z"/>
+<path fill="#257de0" d="M231.0 296v-48.9q0 -4 4 -4h20.0q4 0 4 4v48.9Z"/>
+<path fill="#257de0" d="M261.0 296v-64.6q0 -4 4 -4h20.0q4 0 4 4v64.6Z"/>
+<path fill="#257de0" d="M291.0 296v-76.0q0 -4 4 -4h20.0q4 0 4 4v76.0Z"/>
+<path fill="#257de0" d="M321.0 296v-166.0q0 -4 4 -4h20.0q4 0 4 4v166.0Z"/>
+<path fill="#257de0" d="M351.0 296v-153.1q0 -4 4 -4h20.0q4 0 4 4v153.1Z"/>
+<path fill="#257de0" d="M381.0 296v-60.3q0 -4 4 -4h20.0q4 0 4 4v60.3Z"/>
+<path fill="#257de0" d="M411.0 296v-81.7q0 -4 4 -4h20.0q4 0 4 4v81.7Z"/>
+<path fill="#257de0" d="M441.0 296v-37.4q0 -4 4 -4h20.0q4 0 4 4v37.4Z"/>
+<path fill="#257de0" d="M471.0 296v-36.0q0 -4 4 -4h20.0q4 0 4 4v36.0Z"/>
+<path fill="#257de0" d="M501.0 296v-91.7q0 -4 4 -4h20.0q4 0 4 4v91.7Z"/>
+<path fill="#257de0" d="M531.0 296v-66.0q0 -4 4 -4h20.0q4 0 4 4v66.0Z"/>
+<path fill="#257de0" d="M561.0 296v-76.0q0 -4 4 -4h20.0q4 0 4 4v76.0Z"/>
+<path fill="#257de0" d="M591.0 296v-31.7q0 -4 4 -4h20.0q4 0 4 4v31.7Z"/>
+<path fill="#257de0" d="M621.0 296v-47.4q0 -4 4 -4h20.0q4 0 4 4v47.4Z"/>
+<path fill="#257de0" d="M651.0 296v-1.7q0 -4 4 -4h20.0q4 0 4 4v1.7Z"/>
+<path fill="#257de0" d="M681.0 296v-7.4q0 -4 4 -4h20.0q4 0 4 4v7.4Z"/>
+<path fill="#257de0" d="M711.0 296v-26.0q0 -4 4 -4h20.0q4 0 4 4v26.0Z"/>
+<path fill="#f0654f" d="M741.0 296v-0.0q0 -3 3 -3h22.0q3 0 3 3v0.0Z"/>
+<path fill="#f0654f" d="M771.0 296v-0.0q0 -3 3 -3h22.0q3 0 3 3v0.0Z"/>
+<path fill="#f0654f" d="M831.0 296v-0.0q0 -3 3 -3h22.0q3 0 3 3v0.0Z"/>
+<path fill="#f0654f" d="M891.0 296v-0.0q0 -3 3 -3h22.0q3 0 3 3v0.0Z"/>
+<path fill="#f0654f" d="M951.0 296v-0.0q0 -3 3 -3h22.0q3 0 3 3v0.0Z"/>
+<path stroke="#d1d9e0" d="M0 296.5H1000"/>
+<text x="20" y="319" font-size="17" fill="#59636e" text-anchor="middle">0%</text>
+<text x="260" y="319" font-size="17" fill="#59636e" text-anchor="middle">1%</text>
+<text x="500" y="319" font-size="17" fill="#59636e" text-anchor="middle">2%</text>
+<text x="740" y="319" font-size="17" fill="#59636e" text-anchor="middle">3%</text>
+<text x="980" y="319" font-size="17" fill="#59636e" text-anchor="middle">4%</text>
+<path stroke="#1f2328" stroke-width="1.5" stroke-dasharray="6 4" d="M740.0 118V296"/>
+<text x="750" y="134" font-size="19" fill="#1f2328">promised: below 3%</text>
+<text x="1000" y="344" font-size="17" fill="#59636e" text-anchor="end">true error rate of the accepted answers</text>
+</svg>
